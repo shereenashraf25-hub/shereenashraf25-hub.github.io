@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shereenashraf25-hub.github.io/sitemap.xml
